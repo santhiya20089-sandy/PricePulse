@@ -1,0 +1,26 @@
+# PricePulse
+
+AI-powered dynamic pricing engine that predicts demand and recommends optimal product prices.
+
+## Features
+- Random Forest model for price prediction
+- Features: competitor price, inventory, demand, season, customer segment
+- Streamlit dashboard with low-inventory and high-demand alerts
+
+## Tech Stack
+Python, scikit-learn, Streamlit, Pandas, NumPy
+
+## How to Run
+```
+pip install -r requirements.txt
+python train.py
+streamlit run app.py
+```
+
+## Roadmap
+- Week 3: XGBoost, FastAPI backend, competitor price API
+- Weeks 4-5: Flash sale detection, Kafka/Flink streaming, inventory and demand adjustments
+- Advanced: Reinforcement learning, price optimization, LLM recommendations
+
+## Use Cases
+E-commerce, travel and hospitality, ride-sharing, retail, SaaS pricing.
