@@ -1,0 +1,33 @@
+# PricePulse
+
+AI-powered dynamic pricing engine that predicts demand and recommends optimal product prices.
+
+## Features
+- XGBoost price prediction model
+- FastAPI backend with `/predict` endpoint
+- Competitor price monitoring via REST API (with simulated fallback)
+- Competitor price blending
+- Demand aggregation from click and order events
+- Streamlit dashboard
+- Flash sale alert (high demand + low inventory)
+
+## Tech Stack
+Python, XGBoost, FastAPI, Streamlit, Pandas, Requests
+
+## How to Run
+```
+pip install -r requirements.txt
+python train.py
+uvicorn api:app --reload
+streamlit run app.py
+```
+
+## Test the API
+POST `/predict` with:
+```
+{"sku": "A1", "inventory": 40, "demand": 90, "season": 2, "segment": 1}
+```
+
+## Roadmap
+- Weeks 4-5: Kafka/Flink streaming, TensorFlow model, inventory-based adjustments
+- Advanced: Reinforcement learning, price optimization, LLM recommendations
